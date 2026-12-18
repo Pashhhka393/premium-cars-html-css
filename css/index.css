@@ -200,3 +200,49 @@ header {
     align-self: start;
   }
 }
+
+#popular-section {
+  margin-top: 20px;
+}
+
+#popular-section h2 {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.cars-card {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.car-card img {
+  width: 200px;
+}
+
+.car-card {
+  width: 200px;
+  border-radius: 20px;
+  margin-bottom: 20px;
+}
+
+.car-card p {
+  margin-bottom: 3px;
+}
+
+.more-btn {
+  display: block;
+  text-align: center;
+  color: #fff;
+  border-radius: 10px;
+  padding: 5px 10px;
+  background: rgb(132, 132, 249);
+  cursor: pointer;
+  transition: 0.3s ease-in;
+
+  &:hover {
+    background: rgb(99, 99, 194);
+  }
+}
