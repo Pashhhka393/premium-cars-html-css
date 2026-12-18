@@ -164,6 +164,56 @@
           </div>
         </div>
       </section>
+
+      <section id="slider-section">
+        <!-- Радиокнопки: одинаковый name, разные id -->
+        <input type="radio" id="slide1" name="slider" checked />
+        <input type="radio" id="slide2" name="slider" />
+        <input type="radio" id="slide3" name="slider" />
+        <input type="radio" id="slide4" name="slider" />
+
+        <div class="slider-wrapper">
+          <div class="slide">
+            <img src="img/cars/porsche-911.jpg" alt="Porsche 911" />
+            <div class="slide-content">
+              <h3>Porsche 911</h3>
+              <p>Слайд 1</p>
+            </div>
+          </div>
+
+          <div class="slide">
+            <img src="img/cars/porsche-911.jpg" alt="Porsche 911" />
+            <div class="slide-content">
+              <h3>Porsche 911</h3>
+              <p>Слайд 2</p>
+            </div>
+          </div>
+
+          <div class="slide">
+            <img src="img/cars/porsche-911.jpg" alt="Porsche 911" />
+            <div class="slide-content">
+              <h3>Porsche 911</h3>
+              <p>Слайд 3</p>
+            </div>
+          </div>
+
+          <div class="slide">
+            <img src="img/cars/porsche-911.jpg" alt="Porsche 911" />
+            <div class="slide-content">
+              <h3>Porsche 911</h3>
+              <p>Слайд 4</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Индикаторы: for должен совпадать с id соответствующего radio -->
+        <div id="slider-indicators">
+          <label for="slide1"></label>
+          <label for="slide2"></label>
+          <label for="slide3"></label>
+          <label for="slide4"></label>
+        </div>
+      </section>
     </main>
   </body>
 </html>
