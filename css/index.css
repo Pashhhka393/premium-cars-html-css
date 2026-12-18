@@ -257,7 +257,7 @@ header {
 
 .slider-wrapper {
   position: relative;
-  max-width: 1200px;
+  max-width: 800px;
   height: 600px;
   margin: 30px auto;
   border-radius: 16px;
@@ -315,4 +315,32 @@ header {
 #slide3:checked ~ #slider-indicators label:nth-child(3),
 #slide4:checked ~ #slider-indicators label:nth-child(4) {
   background: #222;
+}
+
+#partners-section {
+  margin-bottom: 30px;
+}
+
+#partners-section h2 {
+  text-align: center;
+  margin: 30px 0;
+}
+
+.logo-partners {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+.logo-partner img {
+  width: 80px;
+}
+
+#footer {
+  padding: 10px 20px;
+  background: rgb(99, 99, 194);
+}
+
+#footer a {
+  color: white;
 }
