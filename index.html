@@ -1,9 +1,52 @@
 <!doctype html>
-<html lang="en">
+<html lang="ru">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <title>Главная - Премиум из окна</title>
+    <link rel="stylesheet" href="css/index.css" />
   </head>
-  <body></body>
+  <body>
+    <header>
+      <div class="container">
+        <div class="header-items">
+          <div class="header-logo" id="logo">
+            <img src="img/logo.png" alt="Логотип Премиум из окна" />
+            <p>Премиум из окна</p>
+          </div>
+
+          <input type="checkbox" id="burger-toggle" class="burger-checkbox" />
+          <label
+            for="burger-toggle"
+            class="burger-icon"
+            aria-label="Открыть меню"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+
+          <nav id="main-nav">
+            <ul class="nav__list-items">
+              <li><a id="nav-login" href="login.html">Войти</a></li>
+              <li><a id="nav-register" href="register.html">Регистрация</a></li>
+              <li>
+                <a id="nav-profile" href="profile.html">Личный кабинет</a>
+              </li>
+              <li>
+                <a id="nav-catalog" href="#popular-section"
+                  >Галерея премиум-авто</a
+                >
+              </li>
+              <li>
+                <a id="go-to-search" href="#search-section"
+                  >Поиск авто</a
+                >
+              </li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </header>
+  </body>
 </html>
