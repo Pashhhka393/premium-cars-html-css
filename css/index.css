@@ -80,6 +80,76 @@ header {
   transition: 0.3s;
 }
 
+#search-section {
+  width: 100%;
+  height: 400px;
+  background: rgb(132, 132, 249);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.search__section-form {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin: 0 auto;
+  width: 100%;
+  max-width: 600px;
+  padding: 0 15px;
+}
+
+.search__section-form #search-input {
+  width: 100%;
+  border: none;
+  outline: none;
+  padding: 10px 20px;
+  border-radius: 15px;
+}
+
+#search-button {
+  background: #032148;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 15px;
+  cursor: pointer;
+
+  transition: 0.3s ease-in-out;
+
+  &:hover {
+    opacity: 0.8;
+  }
+}
+
+#advantages-section {
+  margin-top: 30px;
+}
+
+#advantages-section h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.advantages-items {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.advantages-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  text-align: center;
+}
+
+.advantages-item img {
+  width: 150px;
+  height: 70px;
+}
+
 @media (max-width: 768px) {
   .burger-icon {
     display: flex;
@@ -88,7 +158,7 @@ header {
   #main-nav {
     position: absolute;
     top: 70px;
-    left: 20px;
+    left: 30px;
     width: 100%;
     display: flex;
     flex-direction: column;
@@ -117,5 +187,16 @@ header {
   }
   #burger-toggle:checked + .burger-icon span:nth-child(3) {
     transform: translateY(-8px) rotate(-45deg);
+  }
+
+  .advantages-items {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .nav__list-items {
+    flex-direction: column;
+    align-self: start;
   }
 }

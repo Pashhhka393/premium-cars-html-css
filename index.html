@@ -7,6 +7,7 @@
     <link rel="stylesheet" href="css/index.css" />
   </head>
   <body>
+    <!--ШАПКА главной страницы-->
     <header>
       <div class="container">
         <div class="header-items">
@@ -39,14 +40,62 @@
                 >
               </li>
               <li>
-                <a id="go-to-search" href="#search-section"
-                  >Поиск авто</a
-                >
+                <a id="go-to-search" href="#search-section">Поиск авто</a>
               </li>
             </ul>
           </nav>
         </div>
       </div>
     </header>
+
+    <main>
+      <!--Быстрый поиск по категориям-->
+      <section id="search-section">
+        <h1>Поиск премиум-авто</h1>
+        <form action="" class="search__section-form">
+          <input
+            type="search"
+            id="search-input"
+            list="categories-list"
+            placeholder="Например Porsche 911 Turbo..."
+          />
+          <datalist id="categories-list">
+            <option value="Гиперкар"></option>
+            <option value="Суперкар"></option>
+            <option value="Люкс-седан"></option>
+            <option value="Гран-туризмо"></option>
+          </datalist>
+          <button type="submit" id="search-button">Найти</button>
+        </form>
+      </section>
+
+      <!--Преимущества платформы-->
+      <section id="advantages-section">
+        <h2>Преимущества платформы</h2>
+        <div class="container">
+          <ul class="advantages-items">
+            <li class="advantages-item">
+              <img src="img/icons/download-photo.svg" alt="" />
+              <p>Удобная загрузка фотографий</p>
+            </li>
+
+            <li class="advantages-item">
+              <img src="img/icons/maps-coordinats.svg" alt="" />
+              <p>Точные координаты на карте</p>
+            </li>
+
+            <li class="advantages-item">
+              <img src="img/icons/comments.svg" alt="" />
+              <p>Подробные описания от владельцев</p>
+            </li>
+
+            <li class="advantages-item">
+              <img src="img/icons/information.svg" alt="" />
+              <p>Актуальная информация и отзывы автолюбителей</p>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
   </body>
 </html>
