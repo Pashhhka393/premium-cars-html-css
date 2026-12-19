@@ -1,0 +1,132 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1;
+}
+
+ul {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+  color: black;
+}
+
+header {
+  position: relative;
+  border-bottom: 1px solid gray;
+}
+
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+.header-items {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.header-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.header-logo img {
+  width: 100px;
+  height: 90px;
+}
+
+.header-logo p {
+  font-weight: 700;
+  font-size: 20px;
+}
+
+#main-nav a {
+  transition: 0.3s ease-in;
+  &:hover {
+    color: blue;
+  }
+}
+
+.nav__list-items {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+/*Стили для бургер-иконки*/
+.burger-checkbox {
+  display: none; /* сам чекбокс не видим */
+}
+
+.burger-icon {
+  display: none; /* на десктопе бургер не нужен */
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+}
+
+/*Стилизация полосок бургер-иконки*/
+.burger-icon span {
+  display: block;
+  width: 30px;
+  height: 3px;
+  background: #222;
+  transition: 0.3s;
+}
+
+.login {
+  min-height: 75vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.login input {
+  margin: 10px 0;
+  padding: 5px 10px;
+  border-radius: 10px;
+  border: 1px solid gray;
+}
+
+.login .login-btn {
+  margin-top: 20px;
+  padding: 5px 10px;
+  background: rgb(99, 99, 194);
+  display: block;
+  text-align: center;
+  border-radius: 15px;
+  color: #fff;
+
+  cursor: pointer;
+  transition: 0.3s ease-in;
+
+  &:hover {
+    opacity: 0.85;
+  }
+}
+
+#footer {
+  padding: 10px 20px;
+  background: rgb(99, 99, 194);
+}
+
+#footer a {
+  color: white;
+}
