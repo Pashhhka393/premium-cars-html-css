@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Регистрация - Премиум из окна</title>
+    <link rel="stylesheet" href="css/register.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container">
+        <div class="header-items">
+          <div class="header-logo" id="logo">
+            <img src="img/logo.png" alt="Логотип Премиум из окна" />
+            <p>Премиум из окна</p>
+          </div>
+
+          <input type="checkbox" id="burger-toggle" class="burger-checkbox" />
+          <label
+            for="burger-toggle"
+            class="burger-icon"
+            aria-label="Открыть меню"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+
+          <nav id="main-nav">
+            <ul class="nav__list-items">
+              <li><a id="nav-login" href="login.html">Войти</a></li>
+              <li><a id="nav-register" href="register.html">Регистрация</a></li>
+              <li>
+                <a id="nav-profile" href="profile.html">Личный кабинет</a>
+              </li>
+              <li>
+                <a id="nav-catalog" href="#popular-section"
+                  >Галерея премиум-авто</a
+                >
+              </li>
+              <li>
+                <a id="go-to-search" href="#search-section">Поиск авто</a>
+              </li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="register">
+        <h2>Регистрация</h2>
+        <form action="">
+          <div class="form-field">
+            <label for="register-email">Введите почту: </label>
+            <input
+              id="register-email"
+              type="email"
+              name="email"
+              placeholder="example@yandex.ru"
+              required
+            />
+            <span class="msg-error">Заполните поле</span>
+            <span class="msg-wrong">Некорректный email</span>
+            <span class="msg-success">Отлично!</span>
+          </div>
+
+          <div class="form-field">
+            <label for="register-surname">Введите фамилию: </label>
+            <input
+              id="register-surname"
+              type="text"
+              name="register-surname"
+              placeholder="Иванов"
+              minlength="2"
+              required
+            />
+            <span class="msg-error">Заполните поле</span>
+            <span class="msg-wrong">Некорректное значение</span>
+            <span class="msg-success">Отлично!</span>
+          </div>
+
+          <div class="form-field">
+            <label for="register-name">Введите имя: </label>
+            <input
+              id="register-name"
+              type="text"
+              name="register-name"
+              placeholder="Иван"
+              minlength="5"
+              required
+            />
+            <span class="msg-error">Заполните поле</span>
+            <span class="msg-wrong">Некорректное значение</span>
+            <span class="msg-success">Отлично!</span>
+          </div>
+
+          <div class="form-field">
+            <label for="register-password">Введите пароль: </label>
+            <input
+              id="register-password"
+              type="password"
+              name="register-password"
+              placeholder="12345"
+              minlength="5"
+              required
+            />
+            <span class="msg-error">Заполните поле</span>
+            <span class="msg-wrong">Слишком короткий</span>
+            <span class="msg-success">Отлично!</span>
+          </div>
+
+          <div class="form-field">
+            <label for="register-password-confirm">Повторите пароль: </label>
+            <input
+              id="register-password-confirm"
+              type="password"
+              name="register-password-confirm"
+              placeholder="Повторите пароль"
+              minlength="5"
+              required
+            />
+            <span class="msg-error">Заполните поле</span>
+            <span class="msg-wrong">Слишком короткий</span>
+            <span class="msg-success">Отлично!</span>
+          </div>
+
+          <div class="form-field">
+            <label for="register-birthdate">Дата рождения</label>
+            <input type="date" id="register-birthdate" name="birthdate" />
+          </div>
+          <div class="form-field">
+            <label for="register-phone">Номер телефона</label>
+            <input
+              type="tel"
+              id="register-phone"
+              name="phone"
+              placeholder="+79513142135"
+            />
+          </div>
+
+          <div>
+            <input
+              type="checkbox"
+              id="register-consent"
+              name="register-consent"
+              required
+            />
+            <label for="register-consent"
+              >Согласен на обработку персональных данных</label
+            >
+          </div>
+
+          <button type="submit">Зарегистрироваться</button>
+        </form>
+      </section>
+    </main>
+
+    <footer id="footer">
+      <div>
+        <a href="tel:88005557707">Телефон: 8-800-555-77-07</a>
+        <a href="mailto:info@premium-avto.ru">Email: info@premium-avto.ru</a>
+      </div>
+
+      <div>
+        <a href="index.html">главная</a>
+        <a href="login.html">вход</a>
+        <a href="register.html">регистрация</a>
+        <a href="profile.html">личный кабинет</a>
+        <a href="car.html">страница объекта</a>
+        <a href="admin.html">административная панель</a>
+        <a href="index_dark.html">главная - темная тема</a>
+      </div>
+    </footer>
+  </body>
+</html>
