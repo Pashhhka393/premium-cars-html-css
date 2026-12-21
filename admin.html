@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Админка - Премиум из окна</title>
+    <link rel="stylesheet" href="css/common.css" />
+    <link rel="stylesheet" href="css/admin.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container">
+        <div class="header-items">
+          <div class="header-logo" id="logo">
+            <img src="img/logo.png" alt="Логотип Премиум из окна" />
+            <p>Премиум из окна</p>
+          </div>
+
+          <input type="checkbox" id="burger-toggle" class="burger-checkbox" />
+          <label
+            for="burger-toggle"
+            class="burger-icon"
+            aria-label="Открыть меню"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+
+          <nav id="main-nav">
+            <ul class="nav__list-items">
+              <li><a id="nav-login" href="login.html">Войти</a></li>
+              <li><a id="nav-register" href="register.html">Регистрация</a></li>
+              <li>
+                <a id="nav-profile" href="profile.html">Личный кабинет</a>
+              </li>
+              <li>
+                <a id="nav-catalog" href="index.html#popular-section"
+                  >Галерея премиум-авто</a
+                >
+              </li>
+              <li>
+                <a id="go-to-search" href="index.html#search-section"
+                  >Поиск авто</a
+                >
+              </li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section class="admin-add">
+        <h2>Добавление автомобиля</h2>
+        <form action="">
+          <div class="form-field">
+            <label for="auto-name">Введите название: </label>
+            <input
+              id="auto-name"
+              type="text"
+              name="auto-name"
+              placeholder="BMW X5"
+              required
+            />
+          </div>
+
+          <div class="form-field">
+            <label for="user-name">Введите ФИО: </label>
+            <input
+              id="user-name"
+              type="text"
+              name="user-name"
+              placeholder="Иванов Иван Иванович"
+              required
+            />
+          </div>
+
+          <div class="form-field">
+            <p>Категория</p>
+            <select name="" id="">
+              <option value="">Гиперкар</option>
+              <option value="">Суперкар</option>
+              <option value="">Люкс-седан</option>
+              <option value="">Гран-туризмо</option>
+              <option value="">Классика</option>
+              <option value="">Электрокар</option>
+              <option value="">Другое</option>
+            </select>
+          </div>
+
+          <div class="form-field">
+            <label for="car-description">Описание </label>
+            <textarea
+              id="car-description"
+              name="description"
+              rows="5"
+            ></textarea>
+          </div>
+
+          <div class="form-field">
+            <label for="car-image">Прикрепите изображение: </label>
+            <input
+              id="car-image"
+              type="file"
+              accept="image/*"
+              name="image"
+              required
+            />
+          </div>
+
+          <div class="form-field">
+            <label for="more-car-image">Прикрепите доп. изображения: </label>
+            <input
+              id="more-car-image"
+              type="file"
+              accept="image/*"
+              name="image"
+              required
+            />
+          </div>
+
+          <button type="submit">Добавить автомобиль</button>
+        </form>
+      </section>
+
+      <section id="my-objects">
+        <h2>Мои наблюдения</h2>
+        <div class="container">
+          <div class="objects-cards">
+            <div class="objects-card">
+              <p>Porsche 911 Turbo</p>
+              <p>Добавлено: 01.10.2010</p>
+              <p class="card-check-1">На проверке</p>
+            </div>
+
+            <div class="objects-card">
+              <p>Audi RS8</p>
+              <p>Добавлено: 01.10.2020</p>
+              <p class="card-check-2">Одобрена</p>
+
+            </div>
+
+            <div class="objects-card">
+              <p>Bmw x5</p>
+              <p>Добавлено: 01.10.2011</p>
+              <p class="card-check-3">Отклонена</p>
+
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer id="footer">
+      <div>
+        <a href="tel:88005557707">Телефон: 8-800-555-77-07</a>
+        <a href="mailto:info@premium-avto.ru">Email: info@premium-avto.ru</a>
+      </div>
+
+      <div>
+        <a href="index.html">главная</a>
+        <a href="login.html">вход</a>
+        <a href="register.html">регистрация</a>
+        <a href="profile.html">личный кабинет</a>
+        <a href="car.html">страница объекта</a>
+        <a href="admin.html">административная панель</a>
+        <a href="index_dark.html">главная - темная тема</a>
+      </div>
+    </footer>
+  </body>
+</html>
