@@ -1,0 +1,104 @@
+.admin-add {
+  max-width: 520px;
+  margin: 40px auto;
+  padding: 30px;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.admin-add h2 {
+  text-align: center;
+  font-size: 28px;
+  color: #222;
+  margin-bottom: 24px;
+}
+
+.admin-add form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-field label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #222;
+}
+
+.form-field input:not([type="checkbox"]),
+.form-field select,
+.form-field textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #d0d0d7;
+  border-radius: 10px;
+  font-size: 16px;
+  background: #fafafa;
+  transition:
+    border-color 0.2s,
+    box-shadow 0.2s;
+}
+
+.form-field input:not([type="checkbox"]):focus {
+  outline: none;
+  border-color: rgb(99, 99, 194);
+  background: #fff;
+  box-shadow: 0 0 0 3px rgba(99, 99, 194, 0.15);
+}
+
+#my-objects {
+    margin-bottom: 20px;
+}
+
+#my-objects h2 {
+  text-align: center;
+  margin: 10px 0;
+}
+
+.objects-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+}
+
+.objects-card {
+  width: 200px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.objects-card p {
+  margin-bottom: 5px;
+}
+
+.card-check-1,
+.card-check-2,
+.card-check-3 {
+  text-align: center;
+  width: 100px;
+  border-radius: 20px;
+}
+
+.card-check-1 {
+  background: rgb(239, 234, 76);
+}
+.card-check-2 {
+  background: rgb(71, 205, 23);
+}
+.card-check-3 {
+  background: rgb(205, 23, 23);
+}
